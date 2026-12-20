@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM_Prints | Photo Copy, Colour Print, B/W Print</title>
+  <meta name="description" content="DM_Prints - fast and affordable photo copy and printing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="#top" class="brand"><img src="logo.png" alt="DM_Prints logo"> DM_Prints</a>
+    <div class="links">
+      <a href="#services">Services</a>
+      <a href="#prices">Prices</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header id="top" class="hero">
+    <h1>DM_Prints</h1>
+    <p>Welcome! Fast, clear and affordable printing.</p>
+    <a class="btn light" href="tel:0725251068">📞 Call Now </a>
+    <a class="btn green" href="https://wa.me/94725251068">💬 WhatsApp</a>
+  </header>
+    <section id="poster">
+      <h2>Welcome </h2>
+      <img class="poster" src="poster.jpeg" alt="DM_Prints - One Stop Print Solutions">
+    </section>
+      <section id="services">
+      <h2>Our Services </h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">📄</div>
+          <h3>Photo Copy</h3>
+          <p>Fast and clear copies</p>
+        </div>
+        <div class="card">
+          <div class="icon">🎨</div>
+          <h3>Colour Print</h3>
+          <p>Bright colour prints</p>
+        </div>
+        <div class="card">
+          <div class="icon">🖨️</div>
+          <h3>B/W Print</h3>
+          <p>Black and white prints</p>
+        </div>
+        <div class="card">
+          <div class="icon">📎</div>
+          <h3>Tape Binding</h3>
+          <p>Transparent front sheet, black back sheet</p>
+          <p><strong>Rs. 110</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <h2>Price List </h2>
+      <table>
+        <thead>
+          <tr><th>Item </th><th>Price for double side prints & photo copy  </th></tr>
+        </thead>
+        <tbody id="price-table"></tbody>
+      </table>
+    </section>
+        <section id="order">
+      <h2>Order Online </h2>
+      <form id="order-form" class="calc">
+        <label for="name">Name / பெயர்</label>
+        <input type="text" id="name" required>
+
+        <label for="order-type">Service / சேவை</label>
+        <select id="order-type"></select>
+
+        <label for="order-pages">Pages / பக்கங்கள்</label>
+        <input type="number" id="order-pages" min="1" value="1" required>
+
+        <label for="notes">Notes / குறிப்புகள்</label>
+        <textarea id="notes" rows="3" placeholder="A4, double side, binding..."></textarea>
+
+        <button type="submit" class="btn green">💬 Send Order on WhatsApp</button>
+      </form>
+    </section>
+
+    <section id="hours">
+      <h2>Opening Hours </h2>
+      <table>
+        <tr><td>Monday - Friday</td><td>8:00 AM - 10:00 PM</td></tr>
+        <tr><td>Saturday</td><td>8:00 AM - 10:00 PM</td></tr>
+        <tr><td>Sunday</td><td>Half day</td></tr>
+      </table>
+    </section>
+
+    <section id="calculator">
+      <h2>Price Calculator / விலை கணக்கீடு</h2>
+      <div class="calc">
+        <label for="type">Service / சேவை</label>
+        <select id="type"></select>
+
+        <label for="pages">Pages / பக்கங்கள்</label>
+        <input type="number" id="pages" min="1" value="1">
+
+        <button class="btn" id="calc-btn">Calculate / கணக்கிடு</button>
+        <p id="result"></p>
+      </div>
+    </section>
+          <h3>Find Us </h3> 
+      <iframe class="map"
+        src="https://maps.google.com/maps?q=7.1037065,80.1025878&z=17&output=embed"
+        
+      <a class="btn" target="_blank"
+        href="https://maps.google.com/maps?q=7.1037065,80.1025878&z=17">📍 Open in Google Maps / வழி காட்டு</a>
+      <iframe class="map" src="PASTE_MAP_LINK_HERE" loading="lazy"></iframe>
+
+    <section id="contact">
+      <h2>Contact </h2>
+      <a class="btn" href="tel:0725251068">📞 0725251068</a>
+      <a class="btn" href="tel:0703670333">📞 0703670333</a>
+      <a class="btn green" href="https://wa.me/94725251068">💬 WhatsApp</a>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/94725251068" aria-label="WhatsApp">💬</a>
+
+  <footer>
+    <p>© 2026 DM_Prints. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
